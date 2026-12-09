@@ -44,3 +44,4 @@ python -m unittest discover -s . -t .
 
 ## Статус
 Версия **0.1.0**. Список изменений — в [CHANGELOG.md](CHANGELOG.md).
+(p.s строка для коммита)
